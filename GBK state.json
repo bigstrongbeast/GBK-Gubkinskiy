@@ -9350,6 +9350,17 @@
   "ГОСТ 8509-93 Угол 20 ГОСТ 8509-93 1794990701065.ipt/sketch/Sketch3": "lines=1 circles=0 arcs=0 dims=0",
   "ГОСТ 8509-93 Угол 20 ГОСТ 8509-93 1794990701065.ipt/sketch/Sketch4": "lines=2 circles=0 arcs=0 dims=1"
  },
- "plan": [],
+ "plan": [
+  {
+   "key": "000 ASY GBK Gubkinskiy.iam/occ/010 ASY GBK T beams 1:1*",
+   "op": "set",
+   "why": "Dima 23.11: origin of 010 T beams = origin of 000 (3 Flush, like Tube frame)"
+  },
+  {
+   "key": "000 ASY GBK Gubkinskiy.iam/constraint*",
+   "op": "add",
+   "why": "3 new Flush constraints"
+  }
+ ],
  "check": {}
 }
