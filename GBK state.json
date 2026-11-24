@@ -164,6 +164,16 @@
    "key": "000 ASY GBK Gubkinskiy.iam/joint/*",
    "op": "keep",
    "why": "Dima's joints untouched"
+  },
+  {
+   "key": "GBK 5102 Bridge 01 Railing Sketch.ipt/param/Railing_Height",
+   "op": "add",
+   "why": "Dima 25.11: railing height 1000 (GOST 23120 t.4)"
+  },
+  {
+   "key": "GBK 5102 Bridge 01 Railing Sketch.ipt/param/d1",
+   "op": "set",
+   "why": "d1 = Railing_Height instead of Deck_Width"
   }
  ],
  "check": {}
