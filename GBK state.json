@@ -1,8 +1,8 @@
 {
  "meta": {
-  "time": "2026-11-24 22:45",
+  "time": "2026-11-24 22:59",
   "top": "000 ASY GBK Gubkinskiy.iam",
-  "git_head": "d588d2c"
+  "git_head": "53940ce"
  },
  "state": {
   "000 ASY GBK Gubkinskiy.iam/bom/parts_only": true,
@@ -9384,6 +9384,21 @@
    "key": "000 ASY GBK Gubkinskiy.iam/constraint*",
    "op": "add",
    "why": "3 new Flush constraints"
+  },
+  {
+   "key": "000 ASY GBK Gubkinskiy.iam/occ/ASY GBK 5*",
+   "op": "add",
+   "why": "Dima 24.11: walkway pieces (Bridge 01-09) from DWG layer Мостки, 41 occurrences"
+  },
+  {
+   "key": "000 ASY GBK Gubkinskiy.iam/constraint/*",
+   "op": "keep",
+   "why": "Dima's constraints untouched"
+  },
+  {
+   "key": "000 ASY GBK Gubkinskiy.iam/joint/*",
+   "op": "keep",
+   "why": "Dima's joints untouched"
   }
  ],
  "check": {}
