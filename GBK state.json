@@ -224,6 +224,36 @@
    "key": "Frame 1796011959781;Frame 1796011765460",
    "op": "set",
    "why": "31.3 FG placement of Dima's tubes in 5210/5220 like 5610/5620 (Angle, OffsetX/Y), railcon"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "Deck Sketch;Railing Sketch;sub-asm",
+   "op": "set",
+   "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
   }
  ],
  "check": {}
