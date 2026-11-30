@@ -219,6 +219,11 @@
    "key": "*",
    "op": "set",
    "why": "Dima 30.11: Bridge 02 rebuilt like 5600, 3000 x 1000"
+  },
+  {
+   "key": "Frame 1796011959781;Frame 1796011765460",
+   "op": "set",
+   "why": "31.3 FG placement of Dima's tubes in 5210/5220 like 5610/5620 (Angle, OffsetX/Y), railcon"
   }
  ],
  "check": {}
