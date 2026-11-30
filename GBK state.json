@@ -189,6 +189,21 @@
    "key": "GBK 5602 Bridge 06 Railing Sketch.ipt/*",
    "op": "set",
    "why": "task 30: railing sketch 4000, height 1000, mid 500, posts pitch 1000"
+  },
+  {
+   "key": "Frame 1796004779140.iam/*",
+   "op": "set",
+   "why": "task 30: deck tubes placed like Bridge 01"
+  },
+  {
+   "key": "Frame 1796004867351.iam/*",
+   "op": "set",
+   "why": "task 30: railing tubes placed like Bridge 01"
+  },
+  {
+   "key": "ISO 10799-2*",
+   "op": "set",
+   "why": "task 30: FG member params change with placement and lengths"
   }
  ],
  "check": {}
