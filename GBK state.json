@@ -254,6 +254,11 @@
    "key": "Deck Sketch;Railing Sketch;sub-asm",
    "op": "set",
    "why": "32 rebuild sketches like 5200/5600 (bridge_like01_build build), sizes kept"
+  },
+  {
+   "key": "4 sub-asm 6100-6400",
+   "op": "set",
+   "why": "33 sheet metal samples from Settler, copies GBK 61xx-64xx in Pocket folder"
   }
  ],
  "check": {}
