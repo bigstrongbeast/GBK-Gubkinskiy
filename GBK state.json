@@ -204,6 +204,21 @@
    "key": "ISO 10799-2*",
    "op": "set",
    "why": "task 30: FG member params change with placement and lengths"
+  },
+  {
+   "key": "GBK 5102 Bridge 01 Railing Sketch.ipt/param/*",
+   "op": "set",
+   "why": "Dima 30.11: 5100 size 2200 x 1000 (railing Deck_Length 2079 -> 2200, Deck_Width 750 -> 1000)"
+  },
+  {
+   "key": "ISO 10799-2*",
+   "op": "set",
+   "why": "railing FG members follow the new length"
+  },
+  {
+   "key": "*",
+   "op": "set",
+   "why": "Dima 30.11: Bridge 02 rebuilt like 5600, 3000 x 1000"
   }
  ],
  "check": {}
