@@ -174,6 +174,21 @@
    "key": "GBK 5102 Bridge 01 Railing Sketch.ipt/param/d1",
    "op": "set",
    "why": "d1 = Railing_Height instead of Deck_Width"
+  },
+  {
+   "key": "ASY GBK 5600 Bridge 06.iam/*",
+   "op": "set",
+   "why": "task 30: Bridge 06 rebuilt like Bridge 01 (deck + railing x2 sub-asm), Dima 30.11"
+  },
+  {
+   "key": "GBK 5601 Bridge 06 Deck Sketch.ipt/*",
+   "op": "set",
+   "why": "task 30: deck sketch 4000 x 1000 centred, cross pitch 1000"
+  },
+  {
+   "key": "GBK 5602 Bridge 06 Railing Sketch.ipt/*",
+   "op": "set",
+   "why": "task 30: railing sketch 4000, height 1000, mid 500, posts pitch 1000"
   }
  ],
  "check": {}
