@@ -154,6 +154,16 @@
    "key": "010 ASY GBK Tube frame 1.iam/occ/*",
    "op": "set",
    "why": "task i28 2.7: bridges placed on the red plan (move existing, add copies)"
+  },
+  {
+   "key": "*Bridge*/occ/*Sketch*/visible",
+   "op": "set",
+   "why": "i28: hide deck/railing sketch parts in bridge sub-asm with FG tubes (Dima)"
+  },
+  {
+   "key": "*Railing1*/occ/*Sketch*/visible",
+   "op": "set",
+   "why": "i28: hide Bridge 01 railing sketch (Dima)"
   }
  ],
  "check": {
