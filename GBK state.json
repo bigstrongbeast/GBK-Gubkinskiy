@@ -164,6 +164,11 @@
    "key": "*Railing1*/occ/*Sketch*/visible",
    "op": "set",
    "why": "i28: hide Bridge 01 railing sketch (Dima)"
+  },
+  {
+   "key": "*bridge plan*/sketch/Bridge plan*",
+   "op": "set",
+   "why": "i28: Bridge plan sketch rebuilt with Equal/Coincident/Symmetry, one dim per type (Dima 22:3x)"
   }
  ],
  "check": {
