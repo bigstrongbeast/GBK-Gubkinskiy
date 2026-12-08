@@ -1,8 +1,8 @@
 {
  "meta": {
-  "time": "2026-12-08 19:16",
+  "time": "2026-12-08 19:20",
   "top": "000 ASY GBK Gubkinskiy.iam",
-  "git_head": "b34f90c"
+  "git_head": "04333a1"
  },
  "plan": [
   {
@@ -158,12 +158,12 @@
  ],
  "check": {
   "result": "FAIL",
-  "matched": 13600,
+  "matched": 0,
   "extra": 0,
-  "missing": 12,
-  "broken": 82,
+  "missing": 28,
+  "broken": 0,
   "plan_done": [],
-  "time": "2026-12-08 19:16"
+  "time": "2026-12-08 19:20"
  },
  "state": {
   "000 ASY GBK Gubkinskiy.iam/bom/parts_only": true,
