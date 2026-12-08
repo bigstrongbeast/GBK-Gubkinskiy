@@ -169,6 +169,21 @@
    "key": "*bridge plan*/sketch/Bridge plan*",
    "op": "set",
    "why": "i28: Bridge plan sketch rebuilt with Equal/Coincident/Symmetry, one dim per type (Dima 22:3x)"
+  },
+  {
+   "key": "ASY GBK 6000 Pocket section.iam/occ/ASY middle frame:1/*",
+   "op": "add",
+   "why": "INVA i29: middle frame над first frame (6f594cb0 L10)"
+  },
+  {
+   "key": "ASY GBK 6000 Pocket section.iam/occ/ASY top frame:1/*",
+   "op": "add",
+   "why": "INVA i29: top frame над middle frame (6f594cb0 L10)"
+  },
+  {
+   "key": "ASY GBK 6000 Pocket section.iam/constraint/Flush:[2-7]/*",
+   "op": "add",
+   "why": "INVA i29: 6 Flush middle/top (YZ, XZ, XY +1500)"
   }
  ],
  "check": {
