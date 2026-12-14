@@ -1,8 +1,8 @@
 {
  "meta": {
-  "time": "2026-12-14 21:09",
+  "time": "2026-12-14 21:14",
   "top": "ASY GBK 6000 Pocket section.iam",
-  "git_head": "a5b89c2"
+  "git_head": "ab0f451"
  },
  "plan": [
   {
@@ -184,16 +184,31 @@
    "key": "ASY GBK 6000 Pocket section.iam/constraint/Flush:[2-7]/*",
    "op": "add",
    "why": "INVA i29: 6 Flush middle/top (YZ, XZ, XY +1500)"
+  },
+  {
+   "key": "First frame sketch.ipt/param/d4",
+   "op": "keep",
+   "why": "Численное значение исходного угла d4 сохраняется; экспорт Add2 отдельно проверен через ReferencedEntity"
+  },
+  {
+   "key": "Middle frame sketch.ipt/param/*",
+   "op": "set",
+   "why": "Добавить импорт Lower_Frame_Angle из First frame sketch d4; d1 привязать к нему"
+  },
+  {
+   "key": "Top frame sketch.ipt/param/*",
+   "op": "set",
+   "why": "Добавить импорт Lower_Frame_Angle из First frame sketch d4; d0 привязать к нему"
   }
  ],
  "check": {
   "result": "FAIL",
-  "matched": 13984,
+  "matched": 4,
   "extra": 0,
-  "missing": 12,
-  "broken": 82,
+  "missing": 33,
+  "broken": 0,
   "plan_done": [],
-  "time": "2026-12-09 00:09"
+  "time": "2026-12-14 21:14"
  },
  "state": {
   "ASY GBK 6000 Pocket section.iam/bom/parts_only": false,
@@ -3423,8 +3438,9 @@
   "ISO 10799-2 40x40x2 1797268314609.ipt/sketch/Sketch": "lines=10 circles=0 arcs=8 dims=6",
   "ISO 10799-2 40x40x2 1797268314609.ipt/sketch/Sketch3": "lines=1 circles=0 arcs=0 dims=0",
   "ISO 10799-2 40x40x2 1797268314609.ipt/sketch/Sketch4": "lines=2 circles=0 arcs=0 dims=1",
+  "Middle frame sketch.ipt/param/Lower_Frame_Angle": "62,00 deg = 1.082104",
   "Middle frame sketch.ipt/param/d0": "1400 mm = 140.0",
-  "Middle frame sketch.ipt/param/d1": "62 deg = 1.082104",
+  "Middle frame sketch.ipt/param/d1": "Lower_Frame_Angle = 1.082104",
   "Middle frame sketch.ipt/param/d2": "1500 mm = 150.0",
   "Middle frame sketch.ipt/param/d3": "200 mm = 20.0",
   "Middle frame sketch.ipt/param/d4": "d3 = 20.0",
@@ -3449,7 +3465,8 @@
   "Skeleton 1797180628461.ipt/prop/Material": "Generic",
   "Skeleton 1797180628461.ipt/prop/Part Number": "Skeleton 1797180628461",
   "Skeleton 1797180628461.ipt/prop/Stock Number": "",
-  "Top frame sketch.ipt/param/d0": "62 deg = 1.082104",
+  "Top frame sketch.ipt/param/Lower_Frame_Angle": "62,00 deg = 1.082104",
+  "Top frame sketch.ipt/param/d0": "Lower_Frame_Angle = 1.082104",
   "Top frame sketch.ipt/param/d1": "300 mm = 30.0",
   "Top frame sketch.ipt/param/d2": "1200 mm = 120.0",
   "Top frame sketch.ipt/param/d3": "211,462 mm = 21.146151",
