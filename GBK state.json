@@ -220,6 +220,16 @@
    "key": "GBK 6204 bracket frame 4.ipt/param/*",
    "op": "set",
    "why": "d57 = User Frame_Angle из First frame sketch"
+  },
+  {
+   "key": "GBK 6110 pocket divider.ipt/sheet/flat_pattern",
+   "op": "set",
+   "why": "laser: развёртка создана"
+  },
+  {
+   "key": "GBK 6304 1st floor plate.ipt/sheet/flat_pattern",
+   "op": "set",
+   "why": "laser: развёртка создана"
   }
  ],
  "check": {
